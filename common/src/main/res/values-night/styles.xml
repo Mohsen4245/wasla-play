@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="WaslaParent" parent="android:Theme.Material">
+        <item name="android:statusBarColor">@color/wasla_bg</item>
+        <item name="android:navigationBarColor">@color/wasla_bg</item>
+        <item name="android:windowBackground">@color/wasla_bg</item>
+    </style>
+    <style name="WaslaTheme" parent="WaslaParent">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>

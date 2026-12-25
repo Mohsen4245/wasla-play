@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="wasla_bg">#F2F4FA</color>
+    <color name="wasla_card">#FFFFFF</color>
+    <color name="wasla_text">#141A2E</color>
+    <color name="wasla_sub">#5A6280</color>
+</resources>

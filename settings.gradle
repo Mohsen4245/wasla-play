@@ -1,0 +1,4 @@
+include ':app'
+include ':common'
+include ':ps'
+project(':ps').projectDir = file('ps/android/app')

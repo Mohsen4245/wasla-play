@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_subtitle">Play your games from your phone</string>
+    <string name="settings_title">Settings</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="settings_privacy">Privacy policy</string>
+    <string name="settings_licenses">Licenses and source code</string>
+    <string name="app_title">Wasla</string>
+    <string name="privacy_text"></string>
+</resources>

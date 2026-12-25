@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Momiji: maple leaves on an autumn night -->
+    <color name="md_primary">#A8431A</color>
+    <color name="md_on_primary">#FFFFFF</color>
+    <color name="md_primary_container">#FFDBCF</color>
+    <color name="md_on_primary_container">#3A0D00</color>
+    <color name="md_secondary">#7A5900</color>
+    <color name="md_on_secondary">#FFFFFF</color>
+    <color name="md_secondary_container">#FFE3C7</color>
+    <color name="md_on_secondary_container">#2B1700</color>
+    <color name="md_tertiary">#2F6B31</color>
+    <color name="md_on_tertiary">#FFFFFF</color>
+    <color name="md_tertiary_container">#BBF0B5</color>
+    <color name="md_on_tertiary_container">#002106</color>
+    <color name="md_error">#BA1A1A</color>
+    <color name="md_on_error">#FFFFFF</color>
+    <color name="md_error_container">#FFDAD6</color>
+    <color name="md_on_error_container">#410002</color>
+    <color name="md_background">#F2F4FA</color>
+    <color name="md_surface">#F2F4FA</color>
+    <color name="md_on_surface">#141A2E</color>
+    <color name="md_surface_variant">#E3E5F0</color>
+    <color name="md_on_surface_variant">#454B63</color>
+    <color name="md_surface_container_lowest">#FFFFFF</color>
+    <color name="md_surface_container_low">#FBFCFF</color>
+    <color name="md_surface_container">#FFFFFF</color>
+    <color name="md_surface_container_high">#FFFFFF</color>
+    <color name="md_surface_container_highest">#E6E9F4</color>
+    <color name="md_outline">#767C93</color>
+    <color name="md_outline_variant">#C6C9D8</color>
+    <color name="md_inverse_surface">#2F3347</color>
+    <color name="md_inverse_on_surface">#F1F1F8</color>
+    <color name="md_inverse_primary">#FFB59C</color>
+
+    <!-- Console states -->
+    <color name="state_ready">#8BD88F</color>
+    <color name="state_standby">#F4C06C</color>
+    <color name="state_unknown">#A08C86</color>
+
+    <color name="accent">@color/md_primary</color>
+
+    <color name="stream_text">@android:color/white</color>
+    <color name="stream_background">@android:color/black</color>
+    <color name="stream_overlay_background">#99000000</color>
+
+    <color name="control_primary">#22ffffff</color>
+    <color name="control_pressed">#88ffffff</color>
+
+    <color name="item_delete_background">#B71C1C</color>
+</resources>

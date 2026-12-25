@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_subtitle">العب ألعابك من الموبايل</string>
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_language">اللغة</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">غامق</string>
+    <string name="settings_privacy">سياسة الخصوصية</string>
+    <string name="settings_licenses">التراخيص والكود المصدري</string>
+    <string name="app_title">وصلة</string>
+    <string name="privacy_text"></string>
+</resources>
