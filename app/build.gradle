@@ -215,7 +215,8 @@ android {
             resValue "string", "app_label", "وصلة"
             resValue "string", "app_label_root", "Moonlight (Root)"
 
-            minifyEnabled true
+            // Off: only the unshrunk build has been tested on devices
+            minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
