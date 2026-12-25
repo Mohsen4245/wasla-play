@@ -54,8 +54,8 @@ android {
         }
     }
     buildTypes {
-        debug { buildConfigField "String", "APPLICATION_ID", '"com.wasla.app.debug"' }
-        release { buildConfigField "String", "APPLICATION_ID", '"com.wasla.app"' }
+        debug { buildConfigField "String", "APPLICATION_ID", '"com.nassar.wasla.debug"' }
+        release { buildConfigField "String", "APPLICATION_ID", '"com.nassar.wasla"' }
     }
     buildFeatures {
         viewBinding true

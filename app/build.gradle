@@ -142,7 +142,7 @@ android {
                 }
             }
 
-            applicationId "com.wasla.app"
+            applicationId "com.nassar.wasla"
             dimension "root"
             buildConfigField "boolean", "ROOT_BUILD", "false"
         }
